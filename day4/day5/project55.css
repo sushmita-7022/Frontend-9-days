@@ -1,0 +1,30 @@
+.main-card{
+    background-color: pink;
+    display: flex;
+    flex-direction: col;
+    border: solid;
+}
+.main-card2{
+    display: flex;
+    flex-direction: row;
+    border: solid;
+}
+.main-card3{
+    display: flex;
+    flex-direction: row;
+    border: solid;
+    justify-content: start;
+    align-items: end;
+    height: 100vh;
+
+}
+.card3{
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+}
+
+
+
+
+

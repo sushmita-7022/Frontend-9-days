@@ -1,0 +1,16 @@
+.main-heading{
+    color: bisque;
+background-color: blanchedalmond;
+font-style: italic;
+}
+.box-1{
+    height: 20vh;
+    width: 20vw;
+border: 1px solid black;
+border-radius: 5px;
+}
+.img-style{
+    height: 20vh;
+    width: 20vw;
+    border-radius: 5px;
+}

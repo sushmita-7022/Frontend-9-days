@@ -1,0 +1,17 @@
+.main-container{
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe_ZSsxcp737LqoJ3n4GzEf78l7P7rORiD1w&s);
+    height: 100vh;
+    background-size: cover;
+    
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: end;
+    
+}
+.box-1{
+    background-color: rgb(201, 180, 61);
+    height: 30vh;
+    width: 1000vh;
+}
+

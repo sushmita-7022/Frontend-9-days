@@ -1,0 +1,29 @@
+.main-box1{
+    
+    display: flex;
+    gap: 90px;
+
+}
+.main-box2{
+    display: flex;
+    gap: 80px;
+    
+    border-radius: 20px;
+    background-color: rgb(168, 199, 224);
+    width: 200vh; 
+    margin-top: 10px;
+}
+.main-box3{
+    display: flex;
+  gap: 250px;
+  width: 30vh;
+    
+}
+.main-box4{
+    display: flex;
+    gap: 100px;
+    
+    
+    background-color: lightpink;
+
+}

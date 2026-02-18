@@ -1,0 +1,29 @@
+.logo-details{
+    display:flex;
+    gap: 40px;
+    color: aliceblue;
+
+
+}
+.navbar{
+    display: flex;
+    gap: 30px;
+    justify-content: space-around;
+    height: 80px;
+}
+.box-1{
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    margin-right: 350px;
+    margin-top: 10px;
+}
+.box-2{
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: center;
+    height: 82vh;
+    background-color: black;
+}
+

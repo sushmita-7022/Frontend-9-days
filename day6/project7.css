@@ -1,0 +1,14 @@
+.main-card{
+    display: flex;
+    justify-content: space-around;
+    background-color: rgb(58, 94, 116);
+    height: 60vh;
+}
+.main-card2{
+    background-color: rgb(16, 45, 58);
+    height:40vh
+}
+.main-card1{
+    display: flex;
+    gap: 40px;
+}

@@ -1,0 +1,150 @@
+.main-header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    border: 2px solid gray;
+    background-color: black;
+    color: white;
+    height: 60px;
+    border-radius: 10px;
+    
+
+    
+    
+    
+
+
+}
+.nav-info{
+    display: flex;
+    flex-direction: row;
+    gap: 100px;
+    list-style: none;
+    margin-right: 30px;
+    font-size: 20px;
+}
+
+.img{
+    height: 52px;
+    width: 50px;
+    margin-top: 5px;
+    margin-left: 10px;
+    
+}
+
+
+.ludoimg{
+    height: 25vh;
+    width: 25vh;
+    margin-top: 10px;
+    margin-left: 10px;
+    border-radius: 20px;
+    margin-right: 10px;
+
+}
+.body1{
+    background-color: rgb(241, 241, 241);
+    width: 30vh;
+    margin-top: 30px;
+    border-radius: 10px;
+}
+.textstyle{
+    justify-content: center;
+    margin-left: 30px;
+    margin-bottom: 20px;
+}
+.img22{
+    width: 200px;
+    height: 200px;
+}
+.footer-card{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    margin-top: 50px;
+    background-color: black ;
+    color:white;
+    height: 50vh;
+    
+}
+.search-bar{
+    border: solid;
+    width: 110vh;
+    border-radius: 30px;
+    border-color: rgb(216, 213, 213);
+    align-items: center;
+    margin-left: 250px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding-left: 50px;
+    color: gray;
+    padding: 2px;
+}
+.inbutton{
+    background-color: rgb(105, 158, 228);
+    border-radius: 20px;
+    color: white;
+    padding: 4px;
+    margin-left: 20px;
+    margin-bottom: 10px;
+    width: 70px;
+    border: none;
+}
+.login-btn{
+    border-radius: 15px;
+    background-color: white;
+    color: black;
+    margin-top: 7px;
+    padding-left: 10px;
+    
+}
+.login-btn:hover{
+     background-color: grey;
+     border: none;
+
+}
+.ebox{
+   display: flex; 
+   flex-direction: column;
+   width: 50vh;
+   gap: 20px;
+   align-items: center;
+   margin-left: 80vh;
+   border-radius: 20px;
+   height: 60vh;
+   background-image:linear-gradient(rgb(155, 155, 255),rgb(214, 210, 210)) ;
+   margin-top: 50px;
+
+
+}
+.email{
+    margin-top: 10vh;
+    margin-bottom: 20px;
+    border-radius: 15px;
+    padding: 4px;
+    width: 40vh;
+    
+}
+.password{
+    border-radius: 15px;
+    padding: 4px;
+     width: 40vh;
+    
+
+}
+.sbtn{
+    border: none;
+    padding: 10px;
+    border-radius: 20px;
+    padding-left:  20px;
+    padding-right: 20px;
+    font-weight: 5px;
+
+
+}
+.sbtn:hover{
+    background-color: lightgrey;
+    color: white;
+}
+
+
